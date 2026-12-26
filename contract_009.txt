@@ -1,0 +1,4 @@
+Contract Document 9
+This is a standard legal agreement.
+Violation of the Non-Disclosure Agreement (NDA) carries a penalty of $90,000.
+Client ID: 9
